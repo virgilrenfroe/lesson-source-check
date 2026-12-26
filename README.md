@@ -194,7 +194,7 @@ These came from live Exa searches, with Grok judging each source's stance.
 
 | Claim | Grade | Independent sites |
 |---|---|---|
-| A 2024 study linked 8-hour time-restricted eating to a 91% higher risk of cardiovascular death | contested | 19 |
+| People who eat within an 8-hour window have a 91% higher risk of cardiovascular death | contested | 19 |
 | The average human brain contains about a spoon's worth of microplastics | contested | 16 |
 | Water boils at 100 °C at sea level | well supported | 13 |
 | Light travels at about 300,000 km per second | well supported | 13 |
