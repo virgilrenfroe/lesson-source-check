@@ -1,0 +1,245 @@
+{
+  "default": [
+    {
+      "url": "https://example.org/search-fallback",
+      "title": "No matching fixture entry",
+      "publishedDate": "2024-01-01",
+      "highlights": ["This fallback result is unrelated to the lesson's claims."]
+    }
+  ],
+  "queries": [
+    {
+      "match": "91% of participants lost weight",
+      "results": [
+        {
+          "url": "https://www.healthline.com/nutrition/intermittent-fasting-weight-loss",
+          "title": "Intermittent Fasting and Weight Loss: What the Evidence Shows",
+          "publishedDate": "2024-06-12",
+          "author": "Healthline Editorial Team",
+          "highlights": [
+            "A 2024 analysis of intermittent fasting trials reported that 91% of participants lost weight.",
+            "The article explains how intermittent fasting affects calorie intake."
+          ]
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38123456/",
+          "title": "Intermittent fasting and weight loss: a randomized trial",
+          "publishedDate": "2024-03-01",
+          "author": "M. Alvarez, R. Chen",
+          "highlights": [
+            "Among adults who completed the program, the trial reported that 91% of participants lost weight.",
+            "Weight loss was measured over twelve weeks."
+          ]
+        },
+        {
+          "url": "https://www.healthline.com/nutrition/intermittent-fasting-review",
+          "title": "A second Healthline look at fasting statistics",
+          "publishedDate": "2024-07-01",
+          "highlights": [
+            "A 2024 review repeated that 91% of participants lost weight in one intermittent fasting study."
+          ]
+        }
+      ]
+    },
+    {
+      "match": "lost weight. original study research paper",
+      "results": [
+        {
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/intermittent-fasting-paper",
+          "title": "Original intermittent fasting study: 91% weight-loss result",
+          "publishedDate": "2024-04-02",
+          "highlights": [
+            "The original study paper reports that 91% of participants lost weight during the intermittent fasting intervention."
+          ]
+        }
+      ]
+    },
+    {
+      "match": "lost weight. replication meta-analysis follow-up study",
+      "results": [
+        {
+          "url": "https://www.nutrition.org/fasting-replication-analysis",
+          "title": "Follow-up analysis finds smaller weight-loss effect",
+          "publishedDate": "2025-02-10",
+          "highlights": [
+            "A follow-up meta-analysis found that weight loss was lower than the original 91% figure, and the result did not replicate across controlled trials.",
+            "The authors describe the evidence as mixed."
+          ]
+        }
+      ]
+    },
+    {
+      "match": "lost weight. criticism OR disputed OR questioned OR debunked OR contradictory evidence OR experts disagree",
+      "results": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2024/09/fasting-critique.htm",
+          "title": "Experts question the widely shared 91% intermittent fasting figure",
+          "publishedDate": "2024-09-18",
+          "highlights": [
+            "Critics say the 91% figure is overstated because the study was small and had no control group.",
+            "The critique describes the result as misleading when presented as typical weight loss."
+          ]
+        },
+        {
+          "url": "https://www.statnews.com/2024/10/fasting-claim-analysis/",
+          "title": "What a viral fasting statistic gets wrong",
+          "publishedDate": "2024-10-03",
+          "highlights": [
+            "An analysis found that the 91% weight-loss claim was overstated and based on a small sample."
+          ]
+        }
+      ]
+    },
+    {
+      "match": "spoon's worth of microplastics",
+      "results": [
+        {
+          "url": "https://www.nytimes.com/2025/02/03/health/microplastics-brain.html",
+          "title": "Microplastics Are Piling Up in the Brain, Study Estimates",
+          "publishedDate": "2025-02-03",
+          "highlights": [
+            "In 2025, researchers estimated that the average human brain contains about 5 grams of microplastics, roughly a spoon's worth."
+          ]
+        },
+        {
+          "url": "https://www.nature.com/articles/microplastics-brain-2025",
+          "title": "Microplastics in the human brain: a 2025 estimate",
+          "publishedDate": "2025-02-05",
+          "highlights": [
+            "The 2025 estimate suggests the average human brain contains a spoon's worth of microplastics."
+          ]
+        },
+        {
+          "url": "https://www.nature.com/articles/microplastics-brain-2025-response",
+          "title": "Researchers defend the brain microplastics estimate",
+          "publishedDate": "2025-03-01",
+          "highlights": [
+            "The authors repeated that the average human brain contains a spoon's worth of microplastics in their 2025 estimate."
+          ]
+        },
+        {
+          "url": "https://medicalxpress.com/news/2025-02-microplastics-human-brain-spoon.html",
+          "title": "Study estimates a spoon's worth of microplastics in the human brain",
+          "publishedDate": "2025-02-04",
+          "highlights": [
+            "A 2025 study estimated that the average human brain contains a spoon's worth of microplastics."
+          ]
+        }
+      ]
+    },
+    {
+      "match": "microplastics. replication meta-analysis follow-up study",
+      "results": [
+        {
+          "url": "https://www.cell.com/current-biology/fulltext/microplastics-followup",
+          "title": "Follow-up study measures much lower brain microplastic concentrations",
+          "publishedDate": "2026-01-15",
+          "highlights": [
+            "A 2026 follow-up study measured much lower concentrations than the 2025 estimate and questioned whether the human brain really holds a spoon's worth of microplastics."
+          ]
+        }
+      ]
+    },
+    {
+      "match": "microplastics. criticism OR disputed OR questioned OR debunked OR contradictory evidence OR experts disagree",
+      "results": [
+        {
+          "url": "https://www.science.org/content/article/brain-microplastics-spoon-claim",
+          "title": "Scientists challenge claim that the brain contains a spoon's worth of microplastics",
+          "publishedDate": "2025-04-11",
+          "highlights": [
+            "Critics say the estimate is uncertain and based on a small sample; other studies found much lower concentrations."
+          ]
+        },
+        {
+          "url": "https://www.theguardian.com/science/2025/apr/microplastics-brain-evidence",
+          "title": "Microplastics in the brain: what we know and what remains uncertain",
+          "publishedDate": "2025-04-12",
+          "highlights": [
+            "The evidence is limited and preliminary, and researchers say the spoon comparison is a rough estimate that needs more research."
+          ]
+        }
+      ]
+    },
+    {
+      "match": "water boils at 100 degrees celsius at sea level",
+      "results": [
+        {
+          "url": "https://www.usgs.gov/special-topics/water-science-school/science/boiling-point-water",
+          "title": "Boiling point of water at sea level",
+          "publishedDate": "2023-05-04",
+          "highlights": [
+            "Pure water boils at 100 degrees Celsius at sea level under standard atmospheric pressure."
+          ]
+        },
+        {
+          "url": "https://www.britannica.com/science/boiling-point",
+          "title": "Boiling point of water",
+          "publishedDate": "2024-02-20",
+          "highlights": [
+            "At sea level, water boils at 100 degrees Celsius (212 degrees Fahrenheit)."
+          ]
+        },
+        {
+          "url": "https://www.engineeringtoolbox.com/boiling-points-water-d_926.html",
+          "title": "Water - Boiling Points at Various Pressures",
+          "publishedDate": "2023-11-09",
+          "highlights": [
+            "At standard atmospheric pressure at sea level, water boils at 100 degrees Celsius."
+          ]
+        },
+        {
+          "url": "https://www.usgs.gov/media/water-boiling-faq",
+          "title": "Water science questions: boiling",
+          "publishedDate": "2022-08-17",
+          "highlights": [
+            "Water boils at 100 degrees Celsius at sea level."
+          ]
+        }
+      ]
+    },
+    {
+      "match": "sea level. criticism OR disputed OR questioned OR debunked OR contradictory evidence OR experts disagree",
+      "results": [
+        {
+          "url": "https://www.sciencedirect.com/topics/boiling-point-caveats",
+          "title": "Boiling point of water: factors and caveats",
+          "publishedDate": "2024-01-10",
+          "highlights": [
+            "At sea level pure water boils at 100 degrees Celsius, although dissolved salts can raise the boiling point."
+          ]
+        }
+      ]
+    },
+    {
+      "match": "eight spiders per year",
+      "results": [
+        {
+          "url": "https://www.snopes.com/fact-check/swallow-spiders-sleep/",
+          "title": "Do People Swallow Eight Spiders a Year in Their Sleep?",
+          "publishedDate": "2023-10-24",
+          "highlights": [
+            "No evidence supports the claim that the average person swallows eight spiders per year in their sleep.",
+            "Arachnologists say the figure is a myth."
+          ]
+        },
+        {
+          "url": "https://www.scientificamerican.com/article/spider-swallowing-myth/",
+          "title": "The Spider-Swallowing Myth Persists",
+          "publishedDate": "2024-04-18",
+          "highlights": [
+            "There is no evidence that the average person swallows eight spiders per year while sleeping; experts say the claim is unfounded."
+          ]
+        },
+        {
+          "url": "https://www.livescience.com/animals/spiders/swallow-spiders-sleep-myth",
+          "title": "Where did the eight-spider statistic come from?",
+          "publishedDate": "2024-08-30",
+          "highlights": [
+            "The often-repeated figure is not supported by any study, and researchers did not find data showing that people swallow eight spiders per year."
+          ]
+        }
+      ]
+    }
+  ]
+}
