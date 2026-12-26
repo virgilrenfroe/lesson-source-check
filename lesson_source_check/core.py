@@ -164,6 +164,59 @@ def _llm_summary(llm_client: Optional[Any]) -> Optional[Dict[str, Any]]:
     }
 
 
+def grade_claim_list(
+    claims: Sequence[str],
+    client: Any,
+    llm_client: Optional[Any],
+    exclude_domains: Optional[Set[str]] = None,
+    deep: bool = False,
+    searches_per_claim: int = 4,
+    num_results: int = 8,
+) -> Tuple[List[Dict[str, Any]], float, int, List[str]]:
+    """Search and grade each claim. Returns (entries, exa_cost, searches_run, grading_methods)."""
+    total_cost = 0.0
+    searches_run = 0
+    grading_methods: List[str] = []
+    claim_entries: List[Dict[str, Any]] = []
+
+    for claim in claims:
+        intents = build_intents(claim, searches_per_claim=searches_per_claim, deep=deep)
+        raw_results: List[Dict[str, Any]] = []
+        for intent in intents:
+            response = client.search(
+                intent["query"], type_=intent["type"], num_results=num_results
+            )
+            searches_run += 1
+            try:
+                total_cost += float(response.get("cost") or 0.0)
+            except (TypeError, ValueError):
+                pass
+            for raw_item in response.get("results") or []:
+                item = dict(raw_item)
+                item["search_intent"] = intent["key"]
+                item["found_by"] = intent["label"]
+                item["search_query"] = intent["query"]
+                raw_results.append(item)
+
+        kept = dedupe_sources(claim, raw_results, exclude_domains=exclude_domains)
+        classified, method = classify_sources(claim, kept, llm_client=llm_client)
+        grading_methods.append(method)
+        classified.sort(key=lambda s: STANCE_ORDER.get(s.get("stance"), 9))
+        grade, note, counts = grade_claim(claim, classified)
+        claim_entries.append(
+            {
+                "claim": claim,
+                "grade": grade,
+                "note": note,
+                "counts": counts,
+                "grading_method": method,
+                "sources": [_public_source(s) for s in classified],
+            }
+        )
+
+    return claim_entries, total_cost, searches_run, grading_methods
+
+
 def check_lesson(
     input_value: str,
     out_dir: str = ".",
@@ -209,45 +262,15 @@ def check_lesson(
     if loaded.source_domain:
         exclude_domains.add(loaded.source_domain)
 
-    total_cost = 0.0
-    searches_run = 0
-    grading_methods: List[str] = []
-    claim_entries: List[Dict[str, Any]] = []
-
-    for claim in claims:
-        intents = build_intents(claim, searches_per_claim=searches_per_claim, deep=deep)
-        raw_results: List[Dict[str, Any]] = []
-        for intent in intents:
-            response = client.search(
-                intent["query"], type_=intent["type"], num_results=num_results
-            )
-            searches_run += 1
-            try:
-                total_cost += float(response.get("cost") or 0.0)
-            except (TypeError, ValueError):
-                pass
-            for raw_item in response.get("results") or []:
-                item = dict(raw_item)
-                item["search_intent"] = intent["key"]
-                item["found_by"] = intent["label"]
-                item["search_query"] = intent["query"]
-                raw_results.append(item)
-
-        kept = dedupe_sources(claim, raw_results, exclude_domains=exclude_domains)
-        classified, method = classify_sources(claim, kept, llm_client=llm_client)
-        grading_methods.append(method)
-        classified.sort(key=lambda s: STANCE_ORDER.get(s.get("stance"), 9))
-        grade, note, counts = grade_claim(claim, classified)
-        claim_entries.append(
-            {
-                "claim": claim,
-                "grade": grade,
-                "note": note,
-                "counts": counts,
-                "grading_method": method,
-                "sources": [_public_source(s) for s in classified],
-            }
-        )
+    claim_entries, total_cost, searches_run, grading_methods = grade_claim_list(
+        claims,
+        client,
+        llm_client,
+        exclude_domains=exclude_domains,
+        deep=deep,
+        searches_per_claim=searches_per_claim,
+        num_results=num_results,
+    )
 
     summary = {grade: 0 for grade in GRADES}
     for entry in claim_entries:

@@ -252,3 +252,76 @@ class LLMClient:
         if len(by_index) != len(sources) or any(i not in by_index for i in range(len(sources))):
             raise LLMError("Assessments do not cover every source.")
         return [by_index[i] for i in range(len(sources))]
+
+
+    def align_claims(self, original: List[str], edited: List[str]) -> List[Dict[str, Any]]:
+        """Match claims from an original lesson to claims in an edited version.
+
+        Returns a list of {"original": i or None, "edited": j or None,
+        "change_types": [...], "note": "..."}. Every index appears exactly once.
+        """
+        system = (
+            "You compare the factual claims in an original lesson with the claims in an edited version. "
+            "You only describe differences; you never decide which version is right. Return strict JSON."
+        )
+        user = (
+            "Match each ORIGINAL claim to the EDITED claim that states the same fact, if there is one. "
+            "A match is allowed even when the wording, numbers, certainty or scope changed. "
+            "Use one-to-one matching: each index appears at most once. "
+            "An original claim with no match in the edited version was removed; an edited claim with no "
+            "match in the original was added. Do not match claims about different facts just because they "
+            "share words.\n"
+            "For each matched pair, list change_types from: number, hedge, scope, causal, negation, wording. "
+            "Use an empty list if the wording is the same. Give a short neutral note of what changed.\n"
+            "Return ONLY this JSON shape: "
+            '{{"matches":[{{"original":0,"edited":1,"change_types":[],"note":""}}],'
+            '"removed":[2],"added":[0]}}\n\n'
+            "ORIGINAL CLAIMS:\n{original}\n\nEDITED CLAIMS:\n{edited}"
+        ).format(
+            original=json.dumps({str(i): c for i, c in enumerate(original)}, ensure_ascii=False, indent=0),
+            edited=json.dumps({str(j): c for j, c in enumerate(edited)}, ensure_ascii=False, indent=0),
+        )
+        content = self._complete(
+            [{"role": "system", "content": system}, {"role": "user", "content": user}],
+            max_tokens=max(1200, 60 * (len(original) + len(edited)) + 300),
+        )
+        parsed = _parse_json(content)
+        if not isinstance(parsed, dict) or not isinstance(parsed.get("matches"), list):
+            raise LLMError("Claim alignment did not return a matches list.")
+        pairs: List[Dict[str, Any]] = []
+        seen_o, seen_e = set(), set()
+
+        def _index(value: Any, size: int) -> int:
+            if isinstance(value, bool):
+                raise LLMError("Invalid alignment index.")
+            try:
+                index = int(value)
+            except (TypeError, ValueError) as exc:
+                raise LLMError("Invalid alignment index.") from exc
+            if not 0 <= index < size:
+                raise LLMError("Alignment index out of range.")
+            return index
+
+        for item in parsed["matches"]:
+            if not isinstance(item, dict):
+                raise LLMError("Invalid alignment match.")
+            i = _index(item.get("original"), len(original))
+            j = _index(item.get("edited"), len(edited))
+            if i in seen_o or j in seen_e:
+                raise LLMError("Duplicate alignment index.")
+            seen_o.add(i)
+            seen_e.add(j)
+            types = item.get("change_types") if isinstance(item.get("change_types"), list) else []
+            pairs.append({
+                "original": i,
+                "edited": j,
+                "change_types": [str(t).strip().lower() for t in types],
+                "note": _trim(item.get("note") or "", 240),
+            })
+        for i in range(len(original)):
+            if i not in seen_o:
+                pairs.append({"original": i, "edited": None})
+        for j in range(len(edited)):
+            if j not in seen_e:
+                pairs.append({"original": None, "edited": j})
+        return pairs
