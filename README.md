@@ -188,6 +188,21 @@ Without an LLM, the text is split into sentences. The extractor keeps sentences 
 
 MIT. Copyright (c) 2026 Virgil Renfroe. See `LICENSE`.
 
+## Real test results (Dec 26, 2026)
+
+These came from live Exa searches, with Grok judging each source's stance.
+
+| Claim | Grade | Independent sites |
+|---|---|---|
+| A 2024 study linked 8-hour time-restricted eating to a 91% higher risk of cardiovascular death | contested | 19 |
+| The average human brain contains about a spoon's worth of microplastics | contested | 16 |
+| Water boils at 100 °C at sea level | well supported | 13 |
+| Light travels at about 300,000 km per second | well supported | 13 |
+
+The tool also checked 36 claims across three published interactive science lessons. 34 came back well supported. It flagged 2 claims in a waves lesson as contested ("The water under a crest mostly moves up and down" and "Surface tension is the inward pull in a liquid's skin"). Both are common classroom simplifications that a teacher may want to qualify, not errors.
+
+The live tests cost about 3 cents of Exa search per claim, plus about 4 cents of Grok judging per claim.
+
 ## About the example files
 
 `examples/sample_lesson.md` and `examples/mock_exa.json` exist only to test the tool offline. The search results in `mock_exa.json` are invented test data, not real sources, and the made-up diet claim in the sample lesson is not a real study. For real checks, run the tool with an Exa API key.
