@@ -1,15 +1,15 @@
 {
- "runs_completed": 2,
- "last_run": "run-002",
- "claims_checked_total": 12,
- "verdict_totals": {
-  "supported": 5,
-  "contradicted": 0,
-  "not found": 7
- },
- "exa_calls_total": 30,
- "exa_cost_usd_total": null,
- "exa_access_last": "connector",
- "planted_check_last": "PASSED 3/3 contradicted (run-001)",
- "note": "run-002: extractor fixed; 7 not-found rechecked (3 searches max each); claims 5-15 of lessons 1-3 still to do"
+  "runs_completed": 3,
+  "last_run": "run-003",
+  "claims_checked_total": 22,
+  "verdict_totals": {
+    "supported": 10,
+    "contradicted": 0,
+    "not found": 12
+  },
+  "exa_calls_total": 56,
+  "exa_cost_usd_total": null,
+  "exa_access_last": "connector",
+  "planted_check_last": "PASSED 3/3 contradicted (run-003)",
+  "note": "run-003: 10 claims (L1 4, L2 3, L3 3), 1 search each; claims 5-8/5-7/5-7 by current extractor order, skipping math, already-checked and non-factual lines"
 }

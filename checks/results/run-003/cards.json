@@ -1,0 +1,92 @@
+[
+ {
+  "claim": "If an object moves relative to a reference frame, then the object's position changes.",
+  "lesson": "https://openstax.org/books/college-physics-2e/pages/2-1-displacement",
+  "publisher": "openstax.org",
+  "verdict": "not found",
+  "source": "https://openbooks.library.umass.edu/toggerson-131/chapter/displacement/",
+  "quote": "moves relative to a reference frame (for example, if a professor moves to the right relative to a white board or a passenger moves toward the rear of an airplane), then the object\u2019s position changes.",
+  "note": "Only matches are word-for-word copies of the OpenStax sentence, so they are not independent."
+ },
+ {
+  "claim": "This change in position is known as displacement.",
+  "lesson": "https://openstax.org/books/college-physics-2e/pages/2-1-displacement",
+  "publisher": "openstax.org",
+  "verdict": "supported",
+  "source": "https://digital.nios.ac.in/content/212en/Chapter-9.pdf",
+  "quote": "change in position of the object is called displacement.",
+  "note": ""
+ },
+ {
+  "claim": "The word displacement implies that an object has moved, or has been displaced.",
+  "lesson": "https://openstax.org/books/college-physics-2e/pages/2-1-displacement",
+  "publisher": "openstax.org",
+  "verdict": "not found",
+  "source": "",
+  "quote": "no matching passage",
+  "note": "No independent passage showed this sentence."
+ },
+ {
+  "claim": "When units other than the meter are used in a problem, you may need to convert them into meters.",
+  "lesson": "https://openstax.org/books/college-physics-2e/pages/2-1-displacement",
+  "publisher": "openstax.org",
+  "verdict": "not found",
+  "source": "",
+  "quote": "no matching passage",
+  "note": "Independent pages show unit conversion examples but not this statement."
+ },
+ {
+  "claim": "Often times, atoms bond together following the octet rule (fill valence shell with eight electrons).",
+  "lesson": "https://oercommons.org/authoring/54347-legacy-resource-ionic-bond-reading/view",
+  "publisher": "oercommons.org",
+  "verdict": "not found",
+  "source": "https://chem.libretexts.org/Courses/Madera_Community_College/Madera_Community_College_Introductory_Chemistry_v2/07%3A_Electrons_and_Chemical_Bonding/7.05%3A_The_Octet_Rule",
+  "quote": "no matching passage",
+  "note": "Closest passage says atoms lose, gain or share electrons to resemble a noble gas but does not say eight in the returned text."
+ },
+ {
+  "claim": "Electronegativity is the ability of an atom or molecule to attract electrons.",
+  "lesson": "https://oercommons.org/authoring/54347-legacy-resource-ionic-bond-reading/view",
+  "publisher": "oercommons.org",
+  "verdict": "supported",
+  "source": "https://chem-textbook.ucalgary.ca/version2/chapter-7a-main/ionic-and-covalent-bonding/electronegativity/",
+  "quote": "Electronegativity is a measure of the tendency of an atom to attract electrons (or electron density) towards itself.",
+  "note": ""
+ },
+ {
+  "claim": "Ionic bonds are a chemical bond between two charged atoms.",
+  "lesson": "https://oercommons.org/authoring/54347-legacy-resource-ionic-bond-reading/view",
+  "publisher": "oercommons.org",
+  "verdict": "supported",
+  "source": "https://pressbooks.online.ucf.edu/chemistryfundamentals/chapter/molecular-and-ionic-compounds-2/",
+  "quote": "Ionic bonds are electrostatic forces of attraction, that is, the attractive forces experienced between objects of opposite electrical charge (in this case, cations and anions).",
+  "note": "Wording is wider than the lesson's; a person may want to review."
+ },
+ {
+  "claim": "The laws describe the relationship between forces acting on a body and the motions experienced due to these forces.",
+  "lesson": "https://phys.libretexts.org/Bookshelves/University_Physics/Physics_(Boundless)/4:_The_Laws_of_Motion/4.3:_Newtons_Laws",
+  "publisher": "libretexts.org",
+  "verdict": "not found",
+  "source": "https://pressbooks.openlearnok.org/physicalscience/chapter/newtons-laws/",
+  "quote": "laws describe the relationship between forces acting on a body and the motions experienced due to these forces.",
+  "note": "Same sentence word for word, so it looks like a copy of the lesson, not independent."
+ },
+ {
+  "claim": "A body in motion will not change its velocity unless acted on by a net external force.",
+  "lesson": "https://phys.libretexts.org/Bookshelves/University_Physics/Physics_(Boundless)/4:_The_Laws_of_Motion/4.3:_Newtons_Laws",
+  "publisher": "libretexts.org",
+  "verdict": "supported",
+  "source": "https://labs.phys.utk.edu/mbreinig/phys221core/modules/m2/newton1.html",
+  "quote": "motion continues in motion with constant velocity unless it is acted on by an external net force.",
+  "note": ""
+ },
+ {
+  "claim": "In most real-world cases the outside force that slows a moving object is friction.",
+  "lesson": "https://phys.libretexts.org/Bookshelves/University_Physics/Physics_(Boundless)/4:_The_Laws_of_Motion/4.3:_Newtons_Laws",
+  "publisher": "libretexts.org",
+  "verdict": "supported",
+  "source": "https://www.nasa.gov/wp-content/uploads/2024/01/edc-01-gtom-facilitation-guide-glenn-edc-508.pdf",
+  "quote": "Friction is a special type of force that resists the relative motion of solid surfaces, and fluids sliding against each other.",
+  "note": "Supports friction resisting motion; the 'most real-world cases' framing is not shown."
+ }
+]
