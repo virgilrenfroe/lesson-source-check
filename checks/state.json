@@ -1,14 +1,15 @@
 {
- "runs_completed": 1,
- "last_run": "run-001",
+ "runs_completed": 2,
+ "last_run": "run-002",
  "claims_checked_total": 12,
  "verdict_totals": {
   "supported": 5,
   "contradicted": 0,
   "not found": 7
  },
- "exa_calls_total": 16,
+ "exa_calls_total": 30,
  "exa_cost_usd_total": null,
  "exa_access_last": "connector",
- "planted_check_last": "PASSED 3/3 contradicted (run-001)"
+ "planted_check_last": "PASSED 3/3 contradicted (run-001)",
+ "note": "run-002: extractor fixed; 7 not-found rechecked (3 searches max each); claims 5-15 of lessons 1-3 still to do"
 }

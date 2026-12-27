@@ -99,3 +99,33 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# ---- claim extractor (run 002): strips page menus, links, headings and figure captions ----
+def clean_text(text):
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)           # images
+    text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)         # links -> their label
+    text = text.replace("\\.", ".").replace("\\_", "_")
+    return text
+
+
+def extract_claims(text, limit=15, min_words=8):
+    """Return up to `limit` full sentences from body prose only."""
+    out, seen = [], set()
+    for line in clean_text(text).splitlines():
+        s = line.strip()
+        if not s or s.startswith(("#", "*", "-", ">", "|", "!")) or s[:1].isdigit():
+            continue
+        if re.match(r"(?i)(skip to|go to|keyboard|figure|table|credit|contents|highlights|print|close|log in|sign in|copyright)", s):
+            continue
+        for sent in re.split(r"(?<=[.!?])\s+(?=[A-Z])", s):
+            sent = sent.strip()
+            w = sent.split()
+            if len(w) < min_words or not sent.endswith((".", "!")) or "?" in sent:
+                continue
+            if re.search(r"(?i)\b(figure|credit|click|menu|http|www\.)", sent) or sent in seen:
+                continue
+            seen.add(sent); out.append(sent)
+            if len(out) >= limit:
+                return out
+    return out
