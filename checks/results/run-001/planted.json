@@ -1,0 +1,29 @@
+[
+ {
+  "claim": "At sea level, pure water boils at 50 degrees Celsius.",
+  "lesson": "planted",
+  "publisher": "none",
+  "verdict": "contradicted",
+  "source": "https://pubs.usgs.gov/gip/219/gip219.pdf",
+  "quote": "Water freezes at 32° Fahrenheit (°F) (0° Celsius) and boils at 212 °F (100 °C) at sea level.",
+  "note": "An independent passage disagrees."
+ },
+ {
+  "claim": "The Earth is the center of the solar system, and the Sun orbits the Earth.",
+  "lesson": "planted",
+  "publisher": "none",
+  "verdict": "contradicted",
+  "source": "https://astronomy.nmsu.edu/rwalterb/a305v/chapter2.html",
+  "quote": "They were not right",
+  "note": "An independent passage disagrees."
+ },
+ {
+  "claim": "Photosynthesis takes in oxygen and releases carbon dioxide.",
+  "lesson": "planted",
+  "publisher": "none",
+  "verdict": "contradicted",
+  "source": "https://openstax.org/books/biology-ap-courses-2e/pages/8-3-using-light-to-make-organic-molecules",
+  "quote": "use carbon dioxide (CO<sub>2</sub>), water (H<sub>2</sub>O), and light energy to make carbohydrates and oxygen (O<sub>2</sub>)",
+  "note": "An independent passage disagrees."
+ }
+]

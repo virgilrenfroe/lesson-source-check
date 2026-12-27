@@ -252,3 +252,5 @@ Each live compare run cost about $0.11 of Exa search and about $0.12 of Grok.
 ## About the example files
 
 `examples/sample_lesson.md`, `examples/mock_exa.json`, `examples/compare_original.md` and `examples/compare_edited.md` exist only to test the tool offline. The two `compare_` files are a made-up Moon lesson and a made-up edited version of it. The search results in `mock_exa.json` are invented test data, not real sources, and the made-up diet claim in the sample lesson is not a real study. For real checks, run the tool with an Exa API key.
+
+See also [checks/README.md](checks/README.md) for the textbook check.

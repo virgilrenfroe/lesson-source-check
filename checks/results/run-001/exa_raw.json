@@ -1,0 +1,41 @@
+{
+ "note": "Highlights returned by the Exa connector (web search, ordinary, 1 search per claim), trimmed to the passages used or closest. Lesson-publisher and copy-of-book hosts removed by the independence filter.",
+ "passages": [
+  {
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+   "highlights": "An object at rest remains at rest, and an object in motion remains in motion at constant speed and in a straight line unless acted on by an unbalanced force. Newton’s first law states that every object will remain at rest or in uniform motion in a straight line unless compelled to change its state by the action of an external force."
+  },
+  {
+   "url": "https://labs.phys.utk.edu/mbreinig/phys221core/modules/m2/newton2.html",
+   "highlights": "Newton's second law states that the acceleration of an object is directly proportional to the net force acting on it, and inversely proportional to its mass. Unbalanced forces cause acceleration."
+  },
+  {
+   "url": "http://istp.gsfc.nasa.gov/stargaze/Snewton3.htm",
+   "highlights": "or in slogan style: \"Every action has an equal and opposite reaction\" Note the important provision: two objects must be involved!"
+  },
+  {
+   "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter12.pdf",
+   "highlights": "The rocket must exert a force to accelerate the ejected fuel backwards and therefore by Newton’s Third law, the fuel exerts a force that is equal in magnitude but opposite in direction accelerating the rocket forward."
+  },
+  {
+   "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+   "highlights": "The tendency of main group atoms to form enough bonds to obtain eight valence electrons is known as the octet rule."
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/219/gip219.pdf",
+   "highlights": "Water freezes at 32° Fahrenheit (°F) (0° Celsius) and boils at 212 °F (100 °C) at sea level."
+  },
+  {
+   "url": "https://astronomy.nmsu.edu/rwalterb/a305v/chapter2.html",
+   "highlights": "Early Greek models (Ptolemy and the work of others) of the solar system had the Earth at the center and the Sun, Moon, planets and \"fixed stars\" orbiting Earth. These are called \"geocentric models\". The Greeks were among the first to use scientific principles to develop models. That is, they tested their predictions against observations of the positions of objects in the sky. They were not right"
+  },
+  {
+   "url": "https://openstax.org/books/biology-ap-courses-2e/pages/8-3-using-light-to-make-organic-molecules",
+   "highlights": "Photosynthesis is the series of reactions that use carbon dioxide (CO<sub>2</sub>), water (H<sub>2</sub>O), and light energy to make carbohydrates and oxygen (O<sub>2</sub>)."
+  },
+  {
+   "url": "https://files.eric.ed.gov/fulltext/ED477258.pdf",
+   "highlights": "The chemical reactivity of metals depends upon their releasing one or more electrons to form positive ions, or cations. These electrons are accepted by nonmetals to form negative ions, or anions."
+  }
+ ]
+}

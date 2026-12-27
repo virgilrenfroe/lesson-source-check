@@ -1,0 +1,110 @@
+[
+ {
+  "claim": "Displacement is the change in position of an object.",
+  "lesson": "https://openstax.org/books/college-physics-2e/pages/2-1-displacement",
+  "publisher": "openstax.org",
+  "verdict": "not found",
+  "source": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter4.pdf",
+  "quote": "no matching passage",
+  "note": "The returned independent passages did not show this sentence."
+ },
+ {
+  "claim": "Note that the SI unit for displacement is the meter (m).",
+  "lesson": "https://openstax.org/books/college-physics-2e/pages/2-1-displacement",
+  "publisher": "openstax.org",
+  "verdict": "not found",
+  "source": "https://pressbooks.online.ucf.edu/phy2048tjb/chapter/1-1-position-displacement-and-average-velocity/",
+  "quote": "no matching passage",
+  "note": "The returned independent passages did not state the unit."
+ },
+ {
+  "claim": "Always solve for displacement by subtracting initial position x0 from final position xf.",
+  "lesson": "https://openstax.org/books/college-physics-2e/pages/2-1-displacement",
+  "publisher": "openstax.org",
+  "verdict": "not found",
+  "source": "https://cod.pressbooks.pub/physics1100/chapter/linear-motion/",
+  "quote": "no matching passage",
+  "note": "The returned independent passages were cut off before the formula."
+ },
+ {
+  "claim": "Earth is often used as a reference frame, and we often describe the position of an object as it relates to stationary objects in that reference frame.",
+  "lesson": "https://openstax.org/books/college-physics-2e/pages/2-1-displacement",
+  "publisher": "openstax.org",
+  "verdict": "not found",
+  "source": "https://pwg.gsfc.nasa.gov/stargaze/Sframes1.htm",
+  "quote": "no matching passage",
+  "note": "The returned independent passages discussed frames of reference but not this statement."
+ },
+ {
+  "claim": "Newton’s first law of motion describes inertia. According to this law, a body at rest tends to stay at rest, and a body in motion tends to stay in motion, unless acted on by a net external force.",
+  "lesson": "https://phys.libretexts.org/Bookshelves/University_Physics/Physics_(Boundless)/4:_The_Laws_of_Motion/4.3:_Newtons_Laws",
+  "publisher": "libretexts.org",
+  "verdict": "supported",
+  "source": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+  "quote": "An object at rest remains at rest, and an object in motion remains in motion at constant speed and in a straight line unless acted on by an unbalanced force.",
+  "note": "NASA words it as an unbalanced force; same law."
+ },
+ {
+  "claim": "The acceleration of an object is parallel and directly proportional to the net force acting on the object, is in the direction of the net force, and is inversely proportional to the mass of the object.",
+  "lesson": "https://phys.libretexts.org/Bookshelves/University_Physics/Physics_(Boundless)/4:_The_Laws_of_Motion/4.3:_Newtons_Laws",
+  "publisher": "libretexts.org",
+  "verdict": "supported",
+  "source": "https://labs.phys.utk.edu/mbreinig/phys221core/modules/m2/newton2.html",
+  "quote": "Newton's second law states that the acceleration of an object is directly proportional to the net force acting on it, and inversely proportional to its mass.",
+  "note": "The passage covers proportionality; the direction part is not in the quoted text."
+ },
+ {
+  "claim": "The third law of motion states that for every action, there is an equal and opposite reaction.",
+  "lesson": "https://phys.libretexts.org/Bookshelves/University_Physics/Physics_(Boundless)/4:_The_Laws_of_Motion/4.3:_Newtons_Laws",
+  "publisher": "libretexts.org",
+  "verdict": "supported",
+  "source": "http://istp.gsfc.nasa.gov/stargaze/Snewton3.htm",
+  "quote": "Every action has an equal and opposite reaction",
+  "note": "Same slogan from NASA."
+ },
+ {
+  "claim": "The rocket exerts a large backward force on the gas, and the gas exerts and equal and opposite reaction force forward on the rocket, causing it to launch.",
+  "lesson": "https://phys.libretexts.org/Bookshelves/University_Physics/Physics_(Boundless)/4:_The_Laws_of_Motion/4.3:_Newtons_Laws",
+  "publisher": "libretexts.org",
+  "verdict": "supported",
+  "source": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter12.pdf",
+  "quote": "the fuel exerts a force that is equal in magnitude but opposite in direction accelerating the rocket forward",
+  "note": "MIT describes the same pair of forces."
+ },
+ {
+  "claim": "Ionic compounds are mostly formed between a metal and nonmetal.",
+  "lesson": "https://oercommons.org/authoring/54347-legacy-resource-ionic-bond-reading/view",
+  "publisher": "oercommons.org",
+  "verdict": "not found",
+  "source": "https://files.eric.ed.gov/fulltext/ED477258.pdf",
+  "quote": "no matching passage",
+  "note": "The closest passage describes metals giving electrons to nonmetals but does not say how common this is."
+ },
+ {
+  "claim": "Often times, atoms bond together following the octet rule (atoms seek to fill their valence shell with eight electrons when they bond).",
+  "lesson": "https://oercommons.org/authoring/54347-legacy-resource-ionic-bond-reading/view",
+  "publisher": "oercommons.org",
+  "verdict": "supported",
+  "source": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+  "quote": "The tendency of main group atoms to form enough bonds to obtain eight valence electrons is known as the octet rule.",
+  "note": "Independent OpenStax chemistry text states the same rule."
+ },
+ {
+  "claim": "The atom with the highest electronegativity becomes the negatively charged ion and the atom with the least electronegativity becomes the positively charged ion.",
+  "lesson": "https://oercommons.org/authoring/54347-legacy-resource-ionic-bond-reading/view",
+  "publisher": "oercommons.org",
+  "verdict": "not found",
+  "source": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+  "quote": "no matching passage",
+  "note": "The closest passage is about polar covalent bonds, not ionic ones."
+ },
+ {
+  "claim": "Ionic compounds conduct electricity only when dissolved in water.",
+  "lesson": "https://oercommons.org/authoring/54347-legacy-resource-ionic-bond-reading/view",
+  "publisher": "oercommons.org",
+  "verdict": "not found",
+  "source": "https://ncert.nic.in/textbook/pdf/jesc103.pdf",
+  "quote": "no matching passage",
+  "note": "The returned passage was cut off before it said when ionic compounds conduct; the claim needs a person's check."
+ }
+]

@@ -1,0 +1,256 @@
+[Donate to ISKME](https://www.paypal.com/donate/?hosted_button_id=P8DS2YQV9YB7E)
+
+[OER Commons](https://oercommons.org/)
+
+Discover
+
+* [Resources](https://oercommons.org/oer)
+* [Collections](https://oercommons.org/curated-collections)
+* [Providers](https://oercommons.org/oer/providers)
+
+Hubs
+
+  
+  
+  
+  Featured Hubs
+  
+  [ISKME OER Summits ISKME OER Summits](https://oercommons.org/hubs/oer-summits "ISKME OER Summits")
+  
+  [ \#GoOpen](https://oercommons.org/hubs/GoOpen "")
+  
+  [Climate Education Climate Education](https://oercommons.org/hubs/climate "Climate Education")
+  
+  [AI & OER Community Hub AI & OER Community Hub](https://oercommons.org/hubs/ai-in-oer "AI & OER Community Hub")
+  
+  [PowerED by National Geographic Society PowerED by National Geographic Society](https://oercommons.org/hubs/national-geographic-society "PowerED by National Geographic Society")
+  
+  [OERizona OERizona](https://oercommons.org/hubs/oerizona "OERizona")
+  
+  [See all Hubs](https://oercommons.org/hubs/)
+
+Groups
+
+  
+  
+  
+  Featured Groups
+  
+  [Adult Education Open Community of Resources Adult Education Open Community of Resources](https://oercommons.org/groups/adult-education-open-community-of-resources/45/ "Adult Education Open Community of Resources")
+  
+  [OpenStax Biology 2e OpenStax Biology 2e](https://oercommons.org/groups/openstax-biology-2e/1052/ "OpenStax Biology 2e")
+  
+  [PA STEM Toolkit PA STEM Toolkit](https://oercommons.org/groups/pa-stem-toolkit/2127/ "PA STEM Toolkit")
+  
+  [Pathways Project | Language Teaching Repository @ Boise State Pathways Project | Language Teaching Repository @ Boise State](https://oercommons.org/groups/pathways-project-language-teaching-repository-bois/2388/ "Pathways Project | Language Teaching Repository @ Boise State")
+  
+  [Student Advocacy Student Advocacy](https://oercommons.org/groups/student-advocacy/3810/ "Student Advocacy")
+  
+  [See all Groups](https://oercommons.org/groups/)
+
+Learn More
+
+* [About](https://oercommons.org/about)
+* [Help Center](https://oercommons.org/help-center)
+* [About Hubs](https://oercommons.org/about-hubs)
+* [Services](https://oercommons.org/services)
+* [OER 101](https://oercommons.org/oer-101)
+
+Add OER
+
+{% trans 
+
+#### Open Author
+
+Create a standalone learning module, lesson, assignment, assessment or activity
+
+Create Resource
+
+{% trans 
+
+#### Submit from Web
+
+Submit OER from the web for review by our librarians
+
+[Add Link](https://oercommons.org/courses/add)
+
+[Learn more about creating OER](https://oercommons.org/authoring-overview)
+
+Add OER
+
+* [Add Link](https://oercommons.org/courses/add)
+* Create Resource
+* [About creating OER](https://oercommons.org/authoring-overview)
+
+Subject Applied Science Arts and Humanities Business and Communication Career and Technical Education Education English Language Arts History Law Life Science Mathematics Physical Science Research and Scholarship Social Science Education Level Preschool Lower Primary Upper Primary Middle School High School Community College / Lower Division College / Upper Division Graduate / Professional Career / Technical Adult Education Standard Search
+
+[Advanced Search](https://oercommons.org/advanced-search)
+
+Notifications
+
+[Sign In/Register](https://oercommons.org/login)
+
+* Save
+  
+
+* 
+* Sorry! We aren't able to provide editing in Google Docs because this resource is [Share Only](https://oercommons.org/help) .
+  Please use the Download button to save a copy in another format..
+  
+  Export to Google Docs
+* 
+* Report
+
+* Summary
+* Table of Contents
+
+This short reading discusses several important elements of ionic bonding like electronegativity, the octet rule, and properties of ionic compounds.
+
+[**title "LEGACY RESOURCE - Ionic Bond Reading"**](https://oercommons.org/authoring/54347-legacy-resource-ionic-bond-reading) 2026
+by [Justin Peng](https://oercommons.org/profile/213647)  
+under [license "Creative Commons Attribution Non-Commercial No Derivatives"](http://creativecommons.org/licenses/by-nc-nd/4.0/)
+
+Version History
+
+Cite this work
+
+# LEGACY RESOURCE - Ionic Bond Reading
+
+Created **July 10, 2026** by [Justin Peng](https://oercommons.org/profile/213647)
+
+**Ionic Bonding:**
+
+Did you ever try playing around with magnets when you were younger? If you have, you have probably noticed that the positive and negative ends of the magnets attract each other. This interaction remains the same on the atomic level, with **ionic bonds** (a chemical bond between two charged atoms). Ionic compounds are mostly formed between a metal and nonmetal.
+
+Often times, atoms bond together following the **octet rule** (atoms seek to fill their valence shell with eight electrons when they bond). In an ionic bond, one atom gives up an electron to another atom, resulting in both the atom’s valence shells being filled and one atom becoming positively charged and one atom becoming negatively charged.
+
+The charges of atoms in ionic compounds can be attributed to the **electronegativity** (the ability of an atom or molecule to attract electrons) of the atoms. The atom with the highest electronegativity becomes the negatively charged ion and the atom with the least electronegativity becomes the positively charged ion.
+
+**Properties of Ionic Compounds:**
+
+* Form crystal lattices
+* Hard
+* Brittle
+* High melting points
+* High boiling points
+* Conduct electricity only when dissolved in water
+
+**Examples of Ionic Compounds:**
+
+* Sodium Chloride (table salt) - NaCl
+* Potassium Bromide - KBr
+* Sodium Fluoride - NaF
+* Potassium Iodide - KI
+
+**Khan Academy - Chemical** **Bonds** **:**
+
+[https://youtu.be/CGA8sRwqIFg](https://www.google.com/url?q=https://youtu.be/CGA8sRwqIFg&sa=D&ust=1558038192334000)
+
+**Practice with Ionic Bonds:**
+
+[https://www.oercommons.org/courses/ionic-bonding/view](https://www.google.com/url?q=https://www.oercommons.org/courses/ionic-bonding/view&sa=D&ust=1558038192335000)
+
+**Sources:**
+
+[https://chem.libretexts.org/Bookshelves/Organic\_Chemistry/Supplemental\_Modules\_(Organic\_Chemistry)/Fundamentals/Ionic\_and\_Covalent\_Bonds](https://www.google.com/url?q=https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_\(Organic_Chemistry\)/Fundamentals/Ionic_and_Covalent_Bonds&sa=D&ust=1558038192336000)
+
+[https://chem.libretexts.org/Bookshelves/Introductory\_Chemistry/Book%3A\_Introductory\_Chemistry\_(CK-12)/08%3A\_Ionic\_and\_Metallic\_Bonding/8.09%3A\_Physical\_Properties\_of\_Ionic\_Compounds](https://www.google.com/url?q=https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Book%253A_Introductory_Chemistry_\(CK-12\)/08%253A_Ionic_and_Metallic_Bonding/8.09%253A_Physical_Properties_of_Ionic_Compounds&sa=D&ust=1558038192337000)
+
+Return to top
+
+Subject:
+    Chemistry
+Level:
+    High School
+Material Type:
+    Reading
+
+## Standards
+
+No Alignments yet.
+
+Delete Resource?
+
+Cancel Delete
+
+× Close window
+
+#### Cite this work
+
+* MLA
+* APA
+
+Peng, Justin. "LEGACY RESOURCE - Ionic Bond Reading". OER Commons. Institute for the Study of Knowledge Management in Education, 16 May 2019. Web. 29 Sep. 2026. <https://oercommons.org/authoring/54347-legacy-resource-ionic-bond-reading>.
+
+Peng, J. (2019, May 16). LEGACY RESOURCE - Ionic Bond Reading. OER Commons. Retrieved September 29, 2026, from https://oercommons.org/authoring/54347-legacy-resource-ionic-bond-reading.
+
+copy citation Cancel
+
+× Close window
+
+#### History
+
+Created
+May 16, 2019 _by [Justin Peng](https://oercommons.org/profile/213647)_
+
+Cancel
+
+## Discover
+
+* [Resources](https://oercommons.org/oer)
+* [Collections](https://oercommons.org/curated-collections)
+* [Providers](https://oercommons.org/oer/providers)
+
+## Community
+
+* [All Hubs](https://oercommons.org/hubs/)
+* [All Groups](https://oercommons.org/groups/)
+
+## Create
+
+* Open Author
+* [Submit a Resource](https://oercommons.org/courses/add)
+
+## Our Services
+
+* [About Hubs](https://oercommons.org/about-hubs)
+* [About OER Commons](https://oercommons.org/about)
+* [OER 101](https://oercommons.org/oer-101)
+* [Help Center](https://oercommons.org/help-center)
+
+## My Account
+
+* [My Items](https://oercommons.org/my)
+* [My Groups](https://oercommons.org/groups/my-groups/)
+* [My Hubs](https://oercommons.org/hubs/my-hubs/)
+
+Subscribe to OER Newsletter
+
+Connect with OER Commons [Facebook, Opens in new window](https://www.facebook.com/pages/OER-Commons/197344756972678) [Blue Sky, Opens in new window](https://bsky.app/profile/oercommons.bsky.social)
+
+[Donate to ISKME](https://www.paypal.com/donate/?hosted_button_id=P8DS2YQV9YB7E)
+
+Powered By [](http://iskme.org/)
+
+[Terms of Service](https://oercommons.org/agreement/terms) [Privacy Policy](https://oercommons.org/agreement/privacy) [DMCA](https://oercommons.org/agreement/ip-dcma) [Accessibility Policy](https://oercommons.org/agreement/accessibility) [Collection Policy](https://oercommons.org/agreement/collection-policy)
+
+A project created by ISKME.
+Except where otherwise noted, content on this site is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 License. [Creative Commons Attribution Non-Commercial Share Alike 4.0 International Deed](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+`
+
+## Login
+
+× Sign in / Register
+
+Your email or username: \*
+
+Password: \*
+
+ Show password
+
+[Sign In through your Institution](https://oercommons.org/saml-login)
+
+Create an account 
+
+[Sign In through your Institution](https://oercommons.org/saml-login)
