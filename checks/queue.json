@@ -1,0 +1,187 @@
+{
+  "version": 2,
+  "sources": [
+    "openstax.org",
+    "libretexts.org",
+    "oercommons.org",
+    "khanacademy.org"
+  ],
+  "lessons": [
+    {
+      "id": "openstax-college-physics-2e-2-1-displacement",
+      "publisher": "openstax.org",
+      "subject": "physics",
+      "book": "College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/2-1-displacement",
+      "status": "partial",
+      "claims_total": null,
+      "claims_done": 8,
+      "runs": [
+        "run-001",
+        "run-003"
+      ]
+    },
+    {
+      "id": "libretexts-boundless-4-3-newtons-laws",
+      "publisher": "libretexts.org",
+      "subject": "physics",
+      "book": "Physics (Boundless)",
+      "url": "https://phys.libretexts.org/Bookshelves/University_Physics/Physics_(Boundless)/4:_The_Laws_of_Motion/4.3:_Newtons_Laws",
+      "status": "partial",
+      "claims_total": null,
+      "claims_done": 7,
+      "runs": [
+        "run-001",
+        "run-003"
+      ]
+    },
+    {
+      "id": "oercommons-ionic-bond-reading",
+      "publisher": "oercommons.org",
+      "subject": "chemistry",
+      "book": "Ionic Bond Reading",
+      "url": "https://oercommons.org/authoring/54347-legacy-resource-ionic-bond-reading/view",
+      "status": "partial",
+      "claims_total": null,
+      "claims_done": 7,
+      "runs": [
+        "run-001",
+        "run-003"
+      ]
+    },
+    {
+      "id": "khan-ap-physics-1-what-is-displacement",
+      "publisher": "khanacademy.org",
+      "subject": "physics",
+      "book": "",
+      "url": "https://www.khanacademy.org/science/ap-college-physics-1/xf557a762645cccc5:kinematics/xf557a762645cccc5:scalars-and-vectors-in-1d/a/what-is-displacement",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 0,
+      "runs": []
+    },
+    {
+      "id": "openstax-chemistry-2e-1-1",
+      "publisher": "openstax.org",
+      "subject": "chemistry",
+      "book": "Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-1-chemistry-in-context",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 0,
+      "runs": []
+    },
+    {
+      "id": "oercommons-moles-1",
+      "publisher": "oercommons.org",
+      "subject": "chemistry",
+      "book": "Mini mods moles",
+      "url": "https://oercommons.org/authoring/14971-legacy-resource-mini-mods-general-chemistry-moles/1/view",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 0,
+      "runs": []
+    },
+    {
+      "id": "khan-physics-what-is-displacement",
+      "publisher": "khanacademy.org",
+      "subject": "physics",
+      "book": "",
+      "url": "https://www.khanacademy.org/science/physics/one-dimensional-motion/displacement-velocity-time/a/what-is-displacement",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 0,
+      "runs": []
+    },
+    {
+      "id": "openstax-biology-2e-1-1",
+      "publisher": "openstax.org",
+      "subject": "biology",
+      "book": "Biology 2e",
+      "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 0,
+      "runs": []
+    },
+    {
+      "id": "oercommons-moles-2",
+      "publisher": "oercommons.org",
+      "subject": "chemistry",
+      "book": "Mini mods moles",
+      "url": "https://oercommons.org/authoring/14971-legacy-resource-mini-mods-general-chemistry-moles/2/view",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 0,
+      "runs": []
+    },
+    {
+      "id": "openstax-college-physics-2e-4-3",
+      "publisher": "openstax.org",
+      "subject": "physics",
+      "book": "College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/4-3-newtons-second-law-of-motion-concept-of-a-system",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 4,
+      "runs": [
+        "run-003"
+      ]
+    },
+    {
+      "id": "oercommons-moles-3",
+      "publisher": "oercommons.org",
+      "subject": "chemistry",
+      "book": "Mini mods moles",
+      "url": "https://oercommons.org/authoring/14971-legacy-resource-mini-mods-general-chemistry-moles/3/view",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 0,
+      "runs": []
+    },
+    {
+      "id": "oercommons-units-1",
+      "publisher": "oercommons.org",
+      "subject": "chemistry",
+      "book": "Mini mods units",
+      "url": "https://oercommons.org/authoring/14974-legacy-resource-mini-mods-general-chemistry-units/1/view",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 0,
+      "runs": []
+    },
+    {
+      "id": "oercommons-units-2",
+      "publisher": "oercommons.org",
+      "subject": "chemistry",
+      "book": "Mini mods units",
+      "url": "https://oercommons.org/authoring/14974-legacy-resource-mini-mods-general-chemistry-units/2/view",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 0,
+      "runs": []
+    },
+    {
+      "id": "oercommons-units-3",
+      "publisher": "oercommons.org",
+      "subject": "chemistry",
+      "book": "Mini mods units",
+      "url": "https://oercommons.org/authoring/14974-legacy-resource-mini-mods-general-chemistry-units/3/view",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 0,
+      "runs": []
+    },
+    {
+      "id": "oercommons-ch6-notes",
+      "publisher": "oercommons.org",
+      "subject": "biology",
+      "book": "Guided note outline",
+      "url": "https://oercommons.org/authoring/50899-legacy-resource-chapter-6-guided-note-outline-to-a/view",
+      "status": "pending",
+      "claims_total": null,
+      "claims_done": 0,
+      "runs": []
+    }
+  ]
+}
